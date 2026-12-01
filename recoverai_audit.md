@@ -578,3 +578,7 @@ DEMO_MODE=true
 | `offer_discount` | Score >= 61, amount >= Rs 10,000 |
 | `escalate_to_human` | High-value + low score, or score < 40 |
 | `no_action` | Score < 20 |
+
+## 👨‍💻 Author
+
+**Atul Chaudhary**
